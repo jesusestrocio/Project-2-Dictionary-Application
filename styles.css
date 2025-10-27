@@ -1,0 +1,99 @@
+:root {
+    --background-color: black;
+  }
+*,
+* ::before,
+* ::after {
+  box-sizing: border-box;  
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+body {
+  place-items: center;
+}
+
+  header { 
+    font-size: 24px;
+    text-align: center;
+    padding-bottom: 10px;
+  }
+
+  .calculator-container {
+    display: grid;
+    grid-template-columns: repeat(1);
+    /* grid-template-rows: repeat(1); */
+    gap: 5%;
+    width: 75%;
+    height: 450px;
+    border-style: solid;
+    border-color: rebeccapurple;
+  }
+
+  .input-container {
+    width: auto;
+    height: 50%;
+    border-style: none;
+  }
+
+  .input-area {
+    border-radius: 25%;
+    height: 35px;
+    text-align: right;
+    padding-right: 10%;
+    font-size: 16px;  
+    box-shadow: 0 5px #999;
+  }
+
+  .arithmetic-operators-container {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 1.5%; /* 12 - 48 px*/
+  }
+
+  .arithmetic-operator {
+    border-radius: 35%;
+    width: flex;
+    height: 35px;
+    margin: 2.5px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px #999;
+  }
+
+  .equals {
+    grid-column: 2 / 4;
+    width: flex;
+    height: 35px;
+  }
+
+  .arithmetic-operator :hover {
+    background-color: grey
+  }
+
+  .arithmetic-operator :active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+  }
+
+
+
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {}
+
